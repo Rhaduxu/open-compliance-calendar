@@ -1,0 +1,60 @@
+# United Kingdom, Australia, Middle East, Asia and other jurisdictions.
+- id: uk-mtd-itsa-30k
+  title: Making Tax Digital for Income Tax extends to incomes above GBP 30,000
+  jurisdiction: UK
+  regulation: Making Tax Digital for Income Tax Self Assessment
+  date: 2027-04-06
+  status: in_force
+  applies_to: Sole traders and landlords with qualifying income above GBP 30,000
+  obligation: Keep digital records and send quarterly updates using HMRC-recognised software
+  tags: [tax, digital-reporting]
+  source_url: https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/introduction
+  last_verified: 2026-12-10
+
+- id: uk-mtd-itsa-20k
+  title: Making Tax Digital for Income Tax extends to incomes above GBP 20,000
+  jurisdiction: UK
+  regulation: Making Tax Digital for Income Tax Self Assessment
+  date: 2028-04-06
+  status: in_force
+  applies_to: Sole traders and landlords with qualifying income above GBP 20,000
+  obligation: Keep digital records and send quarterly updates using HMRC-recognised software
+  tags: [tax, digital-reporting]
+  source_url: https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/introduction
+  last_verified: 2026-12-10
+
+- id: au-aml-tranche-2
+  title: AML/CTF obligations for Tranche 2 professions
+  jurisdiction: AU
+  regulation: Anti-Money Laundering and Counter-Terrorism Financing Amendment Act 2024
+  date: 2026-07-01
+  status: in_force
+  applies_to: Lawyers, accountants, conveyancers, real estate professionals and dealers in precious stones and metals
+  obligation: Enrol with AUSTRAC, run an AML/CTF program, customer due diligence and suspicious matter reporting
+  tags: [aml, kyc, real-estate, accounting]
+  source_url: https://www.austrac.gov.au/node/1592
+  last_verified: 2026-12-10
+
+- id: ae-einvoicing-phase-1
+  title: UAE e-invoicing phased implementation begins
+  jurisdiction: AE
+  regulation: UAE Electronic Invoicing System (Ministerial Decisions on e-invoicing)
+  date: 2027-01-01
+  status: in_force
+  applies_to: Businesses in the first implementation wave (larger taxpayers); later waves follow
+  obligation: Issue and receive structured e-invoices through an accredited service provider (Peppol-based 5-corner model)
+  tags: [tax, e-invoicing, vat]
+  source_url: https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-uae-phased-implementation-of-e-invoicing-beginning-january-1-2027.html
+  last_verified: 2026-12-10
+
+- id: in-dpdp-full-application
+  title: India DPDP Rules fully apply
+  jurisdiction: IN
+  regulation: Digital Personal Data Protection Act 2023 and DPDP Rules 2025
+  date: 2027-05-13
+  status: in_force
+  applies_to: Data fiduciaries processing digital personal data in India or offering goods and services to people in India
+  obligation: Notice and consent, security safeguards, breach notification, data principal rights, children's data rules
+  tags: [privacy, data-protection]
+  source_url: https://www.ibanet.org/The-practicalities-of-implimenting-India-digital-personal-data-protection-act
+  last_verified: 2026-12-10

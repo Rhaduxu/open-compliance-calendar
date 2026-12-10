@@ -1,0 +1,180 @@
+# European Union deadlines. One entry per obligation. See CONTRIBUTING.md for field rules.
+- id: eu-eudr-large-operators
+  title: EUDR applies to large and medium operators and traders
+  jurisdiction: EU
+  regulation: Regulation (EU) 2023/1115 as amended by Regulation (EU) 2025/2650
+  date: 2026-12-30
+  status: in_force
+  applies_to: Large and medium operators and traders placing cattle, cocoa, coffee, oil palm, rubber, soya or wood products on the EU market
+  obligation: Due diligence statement with plot geolocation submitted in TRACES before placing on the market or exporting
+  tags: [deforestation, supply-chain, geolocation]
+  source_url: https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation
+  last_verified: 2026-12-10
+
+- id: eu-eudr-micro-small
+  title: EUDR applies to micro and small enterprises
+  jurisdiction: EU
+  regulation: Regulation (EU) 2023/1115 as amended by Regulation (EU) 2025/2650
+  date: 2027-06-30
+  status: in_force
+  applies_to: Natural persons, micro and small enterprises
+  obligation: Same EUDR obligations, simplified declaration for micro and small primary operators
+  tags: [deforestation, supply-chain, sme]
+  source_url: https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation
+  last_verified: 2026-12-10
+
+- id: eu-cra-vulnerability-reporting
+  title: Cyber Resilience Act vulnerability and incident reporting starts
+  jurisdiction: EU
+  regulation: Regulation (EU) 2024/2847 (Cyber Resilience Act), Article 14
+  date: 2026-09-11
+  status: in_force
+  applies_to: Manufacturers of products with digital elements made available in the EU, wherever they are based
+  obligation: Report actively exploited vulnerabilities and severe incidents via the ENISA Single Reporting Platform (early warning within 24 hours)
+  tags: [cybersecurity, product, software]
+  source_url: https://www.enisa.europa.eu/cra-srp/
+  last_verified: 2026-12-10
+
+- id: eu-cra-full-application
+  title: Cyber Resilience Act fully applies
+  jurisdiction: EU
+  regulation: Regulation (EU) 2024/2847 (Cyber Resilience Act)
+  date: 2027-12-11
+  status: in_force
+  applies_to: Manufacturers, importers and distributors of products with digital elements
+  obligation: Essential cybersecurity requirements, conformity assessment, CE marking, SBOM and technical documentation
+  tags: [cybersecurity, product, ce-marking]
+  source_url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
+  last_verified: 2026-12-10
+
+- id: eu-ai-act-article-50
+  title: AI Act transparency obligations (Article 50)
+  jurisdiction: EU
+  regulation: Regulation (EU) 2024/1689 (AI Act), Article 50, as amended by the Digital Omnibus on AI
+  date: 2026-08-02
+  status: in_force
+  applies_to: Providers and deployers of AI systems that interact with people or generate synthetic content
+  obligation: Tell users they are interacting with AI; mark AI-generated content in a machine-readable format
+  tags: [ai, transparency, labelling]
+  source_url: https://lewissilkin.com/insights/2026/07/09/council-of-the-eu-gives-ai-omnibus-final-green-light-102nbb1
+  last_verified: 2026-12-10
+
+- id: eu-ai-act-high-risk-annex-iii
+  title: AI Act high-risk obligations for Annex III systems
+  jurisdiction: EU
+  regulation: Regulation (EU) 2024/1689 (AI Act) as amended by the Digital Omnibus on AI
+  date: 2027-12-02
+  status: delayed
+  applies_to: Providers and deployers of high-risk AI systems listed in Annex III (employment, credit, education, essential services and others)
+  obligation: Risk management, data governance, logging, human oversight, registration in the EU database
+  tags: [ai, high-risk]
+  source_url: https://lewissilkin.com/insights/2026/07/09/council-of-the-eu-gives-ai-omnibus-final-green-light-102nbb1
+  last_verified: 2026-12-10
+
+- id: eu-battery-passport
+  title: Digital battery passport becomes mandatory
+  jurisdiction: EU
+  regulation: Regulation (EU) 2023/1542 (Batteries Regulation), Article 77
+  date: 2027-02-18
+  status: in_force
+  applies_to: Economic operators placing on the market EV batteries, LMT batteries (e-bikes, e-scooters) and industrial batteries above 2 kWh
+  obligation: Battery passport accessible via QR code with unique identifier linked to the EU registry
+  tags: [product, digital-product-passport, batteries]
+  source_url: https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en
+  last_verified: 2026-12-10
+
+- id: eu-machinery-regulation
+  title: Machinery Regulation replaces the Machinery Directive
+  jurisdiction: EU
+  regulation: Regulation (EU) 2023/1230
+  date: 2027-01-20
+  status: in_force
+  applies_to: Manufacturers, importers and distributors of machinery and related products sold in the EU
+  obligation: New essential requirements, digital instructions (paper copy on request), updated EU declaration of conformity
+  tags: [product, machinery, ce-marking]
+  source_url: https://eur-lex.europa.eu/eli/reg/2023/1230/oj
+  last_verified: 2026-12-10
+
+- id: eu-amlr-application
+  title: EU Anti-Money Laundering Regulation applies
+  jurisdiction: EU
+  regulation: Regulation (EU) 2024/1624 (AMLR)
+  date: 2027-07-10
+  status: in_force
+  applies_to: Obliged entities including banks, real estate agents, accountants, lawyers, crypto-asset service providers and traders in high-value goods
+  obligation: Directly applicable customer due diligence, beneficial ownership and reporting rules
+  tags: [aml, kyc, financial-crime]
+  source_url: https://eur-lex.europa.eu/eli/reg/2024/1624/oj
+  last_verified: 2026-12-10
+
+- id: eu-pay-transparency-transposition
+  title: Pay Transparency Directive transposition deadline
+  jurisdiction: EU
+  regulation: Directive (EU) 2023/970
+  date: 2026-06-07
+  status: in_force
+  applies_to: Employers in EU member states (national laws vary; many states transposed late)
+  obligation: Pay range disclosure to candidates, right to pay information, gender pay gap reporting for larger employers
+  tags: [employment, pay-equity]
+  source_url: https://legalbriefs.deloitte.com/post/102n8ec/eu-pay-transparency-directive-latest-country-updates-as-at-6-july-2026
+  last_verified: 2026-12-10
+
+- id: de-einvoice-issuing-large
+  title: Germany B2B e-invoice issuing mandatory for companies above EUR 800,000 turnover
+  jurisdiction: DE
+  regulation: Wachstumschancengesetz (Growth Opportunities Act), section 14 UStG
+  date: 2027-01-01
+  status: in_force
+  applies_to: German businesses with prior-year turnover above EUR 800,000
+  obligation: Issue domestic B2B invoices as structured e-invoices (EN 16931, e.g. XRechnung or ZUGFeRD)
+  tags: [tax, e-invoicing, vat]
+  source_url: https://www.taxually.com/blog/e-invoicing-deadlines-2027
+  last_verified: 2026-12-10
+
+- id: eu-forced-labour-regulation
+  title: EU Forced Labour Regulation applies
+  jurisdiction: EU
+  regulation: Regulation (EU) 2024/3015
+  date: 2027-12-14
+  status: in_force
+  applies_to: Any economic operator placing products on the EU market or exporting them, regardless of size or origin
+  obligation: Products made with forced labour may not be sold in or exported from the EU; authorities can ban and withdraw them
+  tags: [supply-chain, human-rights, product]
+  source_url: https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation_en
+  last_verified: 2026-12-10
+
+- id: eu-data-act-access-by-design
+  title: Data Act access-by-design for new connected products
+  jurisdiction: EU
+  regulation: Regulation (EU) 2023/2854 (Data Act), Article 3(1)
+  date: 2026-09-12
+  status: in_force
+  applies_to: Manufacturers of connected products and providers of related services placed on the EU market from this date
+  obligation: Design products so users can access product data, related service data and metadata directly, by default where feasible
+  tags: [data, iot, product]
+  source_url: https://www.wsgr.com/en/insights/eu-data-act-september-2026-deadline-what-businesses-need-to-know.html
+  last_verified: 2026-12-10
+
+- id: eu-low-value-parcels-duty
+  title: EUR 3 customs duty per item on low-value e-commerce imports
+  jurisdiction: EU
+  regulation: Council Regulation (EU) 2026/382
+  date: 2026-07-01
+  status: in_force
+  applies_to: Non-EU sellers, marketplaces, carriers and brokers handling consignments up to EUR 150 sent to EU consumers
+  obligation: Temporary flat duty per item type replaces the duty exemption until 1 July 2028
+  tags: [customs, e-commerce, import]
+  source_url: https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en
+  last_verified: 2026-12-10
+
+- id: eu-low-value-product-identifiers
+  title: Product identifiers mandatory for low-value e-commerce imports
+  jurisdiction: EU
+  regulation: Council Regulation (EU) 2026/382 and Commission guidance
+  date: 2026-11-01
+  status: in_force
+  applies_to: Declarants of low-value e-commerce consignments into the EU
+  obligation: Provide product identifiers (PIDs) to improve traceability and safety checks
+  tags: [customs, e-commerce, product]
+  source_url: https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en
+  last_verified: 2026-12-10

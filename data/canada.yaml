@@ -1,0 +1,48 @@
+# Canada deadlines (federal and provincial).
+- id: ca-supply-chains-act-report
+  title: Forced and child labour annual report (Supply Chains Act)
+  jurisdiction: CA
+  regulation: Fighting Against Forced Labour and Child Labour in Supply Chains Act (S.C. 2023, c. 9)
+  date: 2026-05-31
+  recurring: annual
+  status: in_force
+  applies_to: Government institutions and entities producing, selling, distributing or importing goods that meet the size or listing thresholds
+  obligation: File an annual report with Public Safety Canada and publish it, describing steps taken to prevent forced and child labour
+  tags: [supply-chain, human-rights, reporting]
+  source_url: https://www.bdo.ca/insights/bill-s-211-building-sustainable-supply-chain-disclosures-within-sustainability-reporting
+  last_verified: 2026-12-10
+
+- id: ca-federal-plastics-registry-phases-2-3
+  title: Federal Plastics Registry phases 2 and 3
+  jurisdiction: CA
+  regulation: CEPA section 46 notice for the Federal Plastics Registry
+  status: delayed
+  applies_to: Manufacturers, importers and service providers of plastic resins and plastic products
+  obligation: Expanded quantity and end-of-life reporting; delayed to at least the 2027 calendar year by a March 2026 notice
+  tags: [plastics, environment, reporting]
+  source_url: https://www.mondaq.com/canada/waste-management/1763838/plan-for-the-ban-update-environment-canada-clarifies-timing-for-delay-of-phases-2-3-of-canadas-federal-plastics-registry
+  last_verified: 2026-12-10
+
+- id: ca-on-job-posting-transparency
+  title: Ontario job postings must show pay, AI use and vacancy status
+  jurisdiction: CA-ON
+  regulation: Employment Standards Act, 2000, Part III.1 (Working for Workers Acts)
+  date: 2026-01-01
+  status: in_force
+  applies_to: Ontario employers with 25 or more employees posting publicly advertised jobs
+  obligation: Include expected pay or a range (spread capped at CAD 50,000 below CAD 200,000), disclose AI use in screening, state whether a vacancy exists, keep records 3 years
+  tags: [employment, pay-equity, ai]
+  source_url: https://www.osler.com/en/insights/blogs/employment-and-labour-law-blog/reminder-for-ontario-employers-incoming-public-job-posting-requirements/
+  last_verified: 2026-12-10
+
+- id: ca-ccspa-royal-assent
+  title: Critical Cyber Systems Protection Act enacted (phased coming into force)
+  jurisdiction: CA
+  regulation: Bill C-8, S.C. 2026, c. 9, Part 2
+  date: 2026-06-15
+  status: in_force
+  applies_to: Designated operators in federally regulated finance, telecommunications, energy and transportation
+  obligation: Cybersecurity programs, supply-chain and third-party risk management, incident reporting; provisions come into force in phases
+  tags: [cybersecurity, critical-infrastructure]
+  source_url: https://www.canada.ca/en/public-safety-canada/news/2026/06/government-of-canada-strengthens-cyber-security-and-critical-infrastructure-with-royal-assent-of-bill-c8.html
+  last_verified: 2026-12-10

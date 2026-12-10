@@ -1,0 +1,157 @@
+# United States deadlines (federal and state).
+- id: us-cpsc-efiling
+  title: CPSC eFiling of certificates of compliance becomes mandatory
+  jurisdiction: US
+  regulation: 16 CFR Part 1110 (Certificates of Compliance)
+  date: 2026-07-08
+  status: in_force
+  applies_to: Importers of CPSC-regulated consumer products, regardless of shipment size
+  obligation: File certificate of compliance data electronically with CBP via the ACE PGA message set at entry
+  tags: [product, import, customs]
+  source_url: https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Certificates
+  last_verified: 2026-12-10
+
+- id: us-cpsc-efiling-ftz
+  title: CPSC eFiling for products entered from a Foreign Trade Zone
+  jurisdiction: US
+  regulation: 16 CFR Part 1110 (Certificates of Compliance)
+  date: 2027-01-08
+  status: in_force
+  applies_to: Importers entering CPSC-regulated products from a Foreign Trade Zone
+  obligation: eFile certificate of compliance data with CBP
+  tags: [product, import, customs]
+  source_url: https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Certificates
+  last_verified: 2026-12-10
+
+- id: us-ada-title-ii-large
+  title: ADA Title II web accessibility deadline for large public entities
+  jurisdiction: US
+  regulation: 28 CFR Part 35, Subpart H (as extended by the April 2026 interim final rule)
+  date: 2027-04-26
+  status: delayed
+  applies_to: State and local governments serving 50,000 people or more, including public schools and universities
+  obligation: Web content and mobile apps conform to WCAG 2.1 Level AA
+  tags: [accessibility, public-sector, wcag]
+  source_url: https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web
+  last_verified: 2026-12-10
+
+- id: us-ada-title-ii-small
+  title: ADA Title II web accessibility deadline for small public entities
+  jurisdiction: US
+  regulation: 28 CFR Part 35, Subpart H (as extended by the April 2026 interim final rule)
+  date: 2028-04-26
+  status: delayed
+  applies_to: State and local governments serving fewer than 50,000 people and special districts
+  obligation: Web content and mobile apps conform to WCAG 2.1 Level AA
+  tags: [accessibility, public-sector, wcag]
+  source_url: https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web
+  last_verified: 2026-12-10
+
+- id: us-packaging-epr-annual-reports
+  title: Packaging EPR annual producer supply reports (CAA states)
+  jurisdiction: US
+  regulation: State packaging EPR laws (California, Colorado, Maryland, Minnesota, Oregon, Washington)
+  date: 2026-05-31
+  recurring: annual
+  status: in_force
+  applies_to: Brand owners and producers of packaged products sold into the listed states
+  obligation: Annual or simplified supply reports to the Circular Action Alliance; SKU and component level data in CA, CO and OR
+  tags: [packaging, epr, environment]
+  source_url: https://www.faegredrinker.com/en/insights/publications/2026/5/extended-producer-responsibility-six-state-reports-due-may-31
+  last_verified: 2026-12-10
+
+- id: us-wa-packaging-pro-membership
+  title: Washington packaging EPR requires PRO membership
+  jurisdiction: US-WA
+  regulation: Washington Recycling Reform Act (SB 5284)
+  date: 2026-07-01
+  status: in_force
+  applies_to: Producers of covered packaging and paper products sold in Washington
+  obligation: Be a member of a registered producer responsibility organization
+  tags: [packaging, epr, environment]
+  source_url: https://www.venable.com/insights/publications/2026/04/epr-deadlines-are-arriving-what-to-do-before
+  last_verified: 2026-12-10
+
+- id: us-ca-ai-transparency-act
+  title: California AI Transparency Act becomes operative
+  jurisdiction: US-CA
+  regulation: SB 942 as amended by AB 853 and SB 1000 (Bus. & Prof. Code 22757 et seq.)
+  date: 2026-08-02
+  status: in_force
+  applies_to: Publicly accessible generative AI systems with more than 1,000,000 monthly users in California
+  obligation: Embed latent disclosures (provenance metadata) in AI-generated image, video and audio and offer a detection tool
+  tags: [ai, transparency, provenance]
+  source_url: https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative
+  last_verified: 2026-12-10
+
+- id: us-ca-capture-device-latent-disclosure
+  title: California capture devices must offer latent provenance disclosure
+  jurisdiction: US-CA
+  regulation: California AI Transparency Act as amended by AB 853
+  date: 2028-01-01
+  status: in_force
+  applies_to: Manufacturers of cameras and recording devices first produced for sale in California from this date
+  obligation: Offer users the option to embed a latent disclosure (manufacturer, device, version, time of capture)
+  tags: [provenance, devices]
+  source_url: https://infobytes.orrick.com/2025-10-17/california-delays-its-ai-transparency-act-and-passes-new-content-laws/
+  last_verified: 2026-12-10
+
+- id: us-fda-fsma-204
+  title: FSMA 204 food traceability rule compliance date
+  jurisdiction: US
+  regulation: 21 CFR Part 1, Subpart S
+  date: 2028-07-20
+  status: delayed
+  applies_to: Entities that manufacture, process, pack or hold foods on the Food Traceability List
+  obligation: Keep key data elements for critical tracking events and provide an electronic sortable spreadsheet within 24 hours on request
+  tags: [food, traceability]
+  source_url: https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods
+  last_verified: 2026-12-10
+
+- id: us-cmmc-phase-2
+  title: CMMC Phase 2 (Level 2 third-party assessments)
+  jurisdiction: US
+  regulation: 32 CFR Part 170 / 48 CFR (DFARS) CMMC program
+  date: 2026-11-10
+  status: suspended
+  applies_to: Defense contractors handling Controlled Unclassified Information
+  obligation: Phase 2 requirements were suspended on 13 July 2026; Phase 1 remains in effect
+  tags: [cybersecurity, defense]
+  source_url: https://dodcio.defense.gov/CMMC/about
+  last_verified: 2026-12-10
+
+- id: us-fincen-residential-real-estate
+  title: FinCEN Residential Real Estate Reporting Rule
+  jurisdiction: US
+  regulation: 31 CFR 1031.320
+  date: 2026-03-01
+  status: vacated
+  applies_to: Settlement agents and title companies in non-financed transfers to entities and trusts
+  obligation: Vacated by a federal court on 19 March 2026; no reports currently required while the order stands
+  tags: [aml, real-estate]
+  source_url: https://www.fincen.gov/resources/rre/
+  last_verified: 2026-12-10
+
+- id: us-mn-pfas-product-reporting
+  title: Minnesota PFAS-in-products initial reports due
+  jurisdiction: US-MN
+  regulation: Minn. Stat. 116.943 (Amara's Law) and MPCA reporting rules
+  date: 2026-09-15
+  status: in_force
+  applies_to: Manufacturers worldwide of products with intentionally added PFAS sold, offered or distributed in Minnesota, including online
+  obligation: Report each product or component with intentionally added PFAS in PRISM and pay the fee (extended reports due 14 December 2026)
+  tags: [pfas, chemicals, product]
+  source_url: https://www.pca.state.mn.us/air-water-land-climate/reporting-pfas-in-products
+  last_verified: 2026-12-10
+
+- id: us-mn-pfas-extended-reports
+  title: Minnesota PFAS reports due for manufacturers with an extension
+  jurisdiction: US-MN
+  regulation: Minn. Stat. 116.943 (Amara's Law)
+  date: 2026-12-14
+  status: in_force
+  applies_to: Manufacturers granted the one-time 90-day reporting extension
+  obligation: Submit the initial PFAS-in-products report in PRISM
+  tags: [pfas, chemicals, product]
+  source_url: https://www.pillsburylaw.com/en/news-and-insights/minnesota-extends-initial-pfas-deadline-september-15-2026.html
+  last_verified: 2026-12-10
