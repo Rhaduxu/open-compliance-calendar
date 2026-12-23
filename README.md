@@ -6,7 +6,7 @@ Commercial regulatory intelligence tools are priced for multinationals. Small co
 
 ## Use it
 
-**Subscribe in your calendar** (after GitHub Pages is enabled):
+**Subscribe in your calendar:**
 
 | Feed | URL |
 |---|---|

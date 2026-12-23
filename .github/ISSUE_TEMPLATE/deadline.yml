@@ -1,0 +1,37 @@
+name: New or changed deadline
+description: Suggest a deadline to add, or report one that changed. No coding needed.
+title: "Deadline: "
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Law or regulation
+      placeholder: Regulation (EU) 2023/1115 (EUDR)
+    validations:
+      required: true
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction
+      placeholder: EU, US, US-CA, CA-ON, DE
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: textarea
+    id: obligation
+    attributes:
+      label: Who must do what
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official source
+      placeholder: https://
+    validations:
+      required: true
