@@ -27,11 +27,13 @@ Generated from `data/*.yaml` by `scripts/occal.py build`. Do not edit by hand.
 | 2027-01-01 | DE | Germany B2B e-invoice issuing mandatory for companies above EUR 800,000 turnover | in_force | [link](https://www.taxually.com/blog/e-invoicing-deadlines-2027) |
 | 2027-01-08 | US | CPSC eFiling for products entered from a Foreign Trade Zone | in_force | [link](https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Certificates) |
 | 2027-01-20 | EU | Machinery Regulation replaces the Machinery Directive | in_force | [link](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) |
+| 2027-01-25 | RO | Romania micro-enterprise tax for Q4 2026 (form 100) | in_force | [link](https://www.noope.ro/blog/calendar-fiscal-2027) |
 | 2027-02-18 | EU | Digital battery passport becomes mandatory | in_force | [link](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en) |
 | 2027-04-01 | RO | Romania update of registered activity codes to CAEN Rev. 3 | in_force | [link](https://www.onrc.ro/index.php/ro/?id=1824) |
 | 2027-04-06 | UK | Making Tax Digital for Income Tax extends to incomes above GBP 30,000 | in_force | [link](https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/introduction) |
 | 2027-04-26 | US | ADA Title II web accessibility deadline for large public entities | delayed | [link](https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web) |
 | 2027-05-13 | IN | India DPDP Rules fully apply | in_force | [link](https://www.ibanet.org/The-practicalities-of-implimenting-India-digital-personal-data-protection-act) |
+| 2027-05-25 | RO | Romania single tax return (form 212) for 2026 income | in_force | [link](https://www.legistm.ro/blog/declaratia-unica-2027) |
 | 2027-06-30 | EU | EUDR applies to micro and small enterprises | in_force | [link](https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation) |
 | 2027-07-10 | EU | EU Anti-Money Laundering Regulation applies | in_force | [link](https://eur-lex.europa.eu/eli/reg/2024/1624/oj) |
 | 2027-12-02 | EU | AI Act high-risk obligations for Annex III systems | delayed | [link](https://lewissilkin.com/insights/2026/07/09/council-of-the-eu-gives-ai-omnibus-final-green-light-102nbb1) |

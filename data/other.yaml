@@ -71,3 +71,28 @@
   source_url: https://www.onrc.ro/index.php/ro/?id=1824
   last_verified: 2026-12-23
   notes: The original date was 25 September 2026. Some press reports give 25 March 2027; the trade register's notice of 5 October 2026 says 1 April 2027.
+
+- id: ro-micro-tax-q4-2026
+  title: Romania micro-enterprise tax for Q4 2026 (form 100)
+  jurisdiction: RO
+  regulation: Romanian Tax Code (Law 227/2015), Article 56
+  date: 2027-01-25
+  status: in_force
+  applies_to: Romanian companies taxed as micro-enterprises
+  obligation: Declare (form 100) and pay the micro-enterprise income tax for the fourth quarter of 2026
+  tags: [tax]
+  source_url: https://www.noope.ro/blog/calendar-fiscal-2027
+  last_verified: 2026-12-23
+  notes: For 2021-2025 this quarter was due in June of the next year. The January date is back for Q4 2026.
+
+- id: ro-single-tax-return-2026-income
+  title: Romania single tax return (form 212) for 2026 income
+  jurisdiction: RO
+  regulation: Romanian Tax Code (Law 227/2015), Article 122
+  date: 2027-05-25
+  status: in_force
+  applies_to: Sole traders and individuals with self-employment, rental, investment or similar income in 2026
+  obligation: File the single tax return and pay the income tax and social contributions due
+  tags: [tax, sme]
+  source_url: https://www.legistm.ro/blog/declaratia-unica-2027
+  last_verified: 2026-12-23
