@@ -58,3 +58,16 @@
   tags: [privacy, data-protection]
   source_url: https://www.ibanet.org/The-practicalities-of-implimenting-India-digital-personal-data-protection-act
   last_verified: 2026-12-10
+
+- id: ro-caen-rev3-update
+  title: Romania update of registered activity codes to CAEN Rev. 3
+  jurisdiction: RO
+  regulation: Government Decision 788/2026, extending the CAEN Rev. 3 implementation period (Government Decision 284/2025)
+  date: 2027-04-01
+  status: in_force
+  applies_to: Companies, sole traders and other professionals registered with the Romanian trade register before 2025 that still have CAEN Rev. 2 codes
+  obligation: Update the registered activity codes from CAEN Rev. 2 to CAEN Rev. 3 at the trade register (ONRC)
+  tags: [corporate, registration]
+  source_url: https://www.onrc.ro/index.php/ro/?id=1824
+  last_verified: 2026-12-23
+  notes: The original date was 25 September 2026. Some press reports give 25 March 2027; the trade register's notice of 5 October 2026 says 1 April 2027.
