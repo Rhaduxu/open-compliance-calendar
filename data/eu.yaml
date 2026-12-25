@@ -178,3 +178,53 @@
   tags: [customs, e-commerce, product]
   source_url: https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en
   last_verified: 2026-12-10
+
+- id: fr-einvoicing-reception-large-issuing
+  title: France e-invoicing, reception for all and issuing for large companies
+  jurisdiction: FR
+  regulation: French B2B e-invoicing and e-reporting reform
+  date: 2026-09-01
+  status: in_force
+  applies_to: All VAT-registered businesses established in France (reception); large and mid-size companies (issuing and e-reporting)
+  obligation: Be able to receive e-invoices through an approved platform; large and mid-size companies must also issue e-invoices and report data
+  tags: [tax, e-invoicing, vat]
+  source_url: https://www.legifiscal.fr/reperes-fiscaux/facturation-electronique-calendrier-obligations.html
+  last_verified: 2026-12-25
+
+- id: fr-einvoicing-sme-issuing
+  title: France e-invoicing, issuing for small companies
+  jurisdiction: FR
+  regulation: French B2B e-invoicing and e-reporting reform
+  date: 2027-09-01
+  status: in_force
+  applies_to: Small and medium-sized companies and micro-enterprises in France
+  obligation: Issue e-invoices through an approved platform and report transaction data
+  tags: [tax, e-invoicing, vat, sme]
+  source_url: https://www.legifiscal.fr/reperes-fiscaux/facturation-electronique-calendrier-obligations.html
+  last_verified: 2026-12-25
+
+- id: pl-ksef-smallest-businesses
+  title: Poland KSeF e-invoicing for the smallest businesses
+  jurisdiction: PL
+  regulation: Polish VAT Act, National e-Invoicing System (KSeF)
+  date: 2027-01-01
+  status: in_force
+  applies_to: Businesses in Poland with invoiced sales up to PLN 10,000 gross a month, which could still invoice outside KSeF in 2026
+  obligation: Issue invoices in KSeF
+  tags: [tax, e-invoicing, vat, sme]
+  source_url: https://www.portalspozywczy.pl/technologie/wiadomosci/od-1-stycznia-ksef-takze-dla-najmniejszych-firm-kary-dopiero-w-2028-r,297057.html
+  last_verified: 2026-12-25
+  notes: Businesses with 2024 sales above PLN 200 million had to start on 1 February 2026, and most others on 1 April 2026.
+
+- id: pl-ksef-penalties
+  title: Poland KSeF penalties start
+  jurisdiction: PL
+  regulation: Polish VAT Act, as amended by the act signed on 16 December 2026
+  date: 2028-01-01
+  status: in_force
+  applies_to: Businesses in Poland that must invoice in KSeF
+  obligation: Financial penalties for breaches of the KSeF duties start to apply
+  tags: [tax, e-invoicing, vat]
+  source_url: https://www.portalspozywczy.pl/technologie/wiadomosci/od-1-stycznia-ksef-takze-dla-najmniejszych-firm-kary-dopiero-w-2028-r,297057.html
+  last_verified: 2026-12-25
+  notes: The penalties were first due to start on 1 January 2027.
