@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import html
 import json
 import re
 import sys
@@ -27,6 +28,9 @@ NEEDS_DATE = {"in_force", "proposed"}
 RECURRING = {"annual", "quarterly", "monthly"}
 ID_RE = re.compile(r"^[a-z]{2}(-[a-z0-9]+)+$")
 JUR_RE = re.compile(r"^(EU|[A-Z]{2})(-[A-Z0-9]{1,3})?$")
+# Tags become file names and links; URLs go into the feeds and the pages as they are.
+TAG_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+URL_RE = re.compile(r"https://[^\s<>\"'`\\\x00-\x1f\x7f]+")
 STALE_DAYS = 180
 
 
@@ -83,11 +87,13 @@ def validate(entries, today: dt.date | None = None) -> tuple[list[str], list[str
         if e.get("recurring") and e["recurring"] not in RECURRING:
             errors.append(f"{where}: recurring must be one of {sorted(RECURRING)}")
         url = str(e.get("source_url", ""))
-        if url and not url.startswith("https://"):
-            errors.append(f"{where}: source_url must start with https://")
+        if url and not URL_RE.fullmatch(url):
+            errors.append(f"{where}: source_url must be one https:// address without spaces, quotes or line breaks")
         if e.get("tags") is not None and not (
                 isinstance(e["tags"], list) and all(isinstance(t, str) for t in e["tags"])):
             errors.append(f"{where}: tags must be a list of strings")
+        elif any(not TAG_RE.fullmatch(t) for t in e.get("tags") or []):
+            errors.append(f"{where}: tags may use only lowercase letters, digits and single hyphens")
         if e.get("last_verified"):
             try:
                 lv = _as_date(e["last_verified"])
@@ -103,7 +109,8 @@ def validate(entries, today: dt.date | None = None) -> tuple[list[str], list[str
 # ------------------------------------------------------------------ build
 
 def _ics_escape(text: str) -> str:
-    return (str(text).replace("\\", "\\\\").replace(";", "\\;")
+    text = str(text).replace("\r\n", "\n").replace("\r", "\n")
+    return (text.replace("\\", "\\\\").replace(";", "\\;")
             .replace(",", "\\,").replace("\n", "\\n"))
 
 
@@ -201,7 +208,7 @@ def build(out: Path, entries: list[dict], stamp: dt.datetime | None = None) -> l
 
 def to_index(out: Path, files: list[Path], count: int, stamp: dt.datetime) -> str:
     feeds = sorted(str(f.relative_to(out)) for f in files if f.suffix == ".ics")
-    items = "\n".join(f'<li><a href="{f}">{f}</a></li>' for f in feeds)
+    items = "\n".join(f'<li><a href="{html.escape(f)}">{html.escape(f)}</a></li>' for f in feeds)
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open Compliance Calendar</title>

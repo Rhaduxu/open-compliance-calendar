@@ -62,8 +62,23 @@ class TestValidate(unittest.TestCase):
         errors, _ = occal.validate([("a.yaml", dict(GOOD)), ("b.yaml", dict(GOOD))], today=TODAY)
         self.assertTrue(any("duplicate" in e for e in errors))
 
+    def test_unsafe_tags(self):
+        for bad in ("../../x", 'x"><img src=x>', "a b", "Tax", ""):
+            self.assertTrue(check(tags=[bad])[0], bad)
+        self.assertEqual(check(tags=["supply-chain", "tax"])[0], [])
+
+    def test_unsafe_source_url(self):
+        for bad in ("https://a.example\nATTENDEE:x", "https://a.example/\r", 'https://a.example/"x', "http://a.example", "https://a b"):
+            self.assertTrue(check(source_url=bad)[0], repr(bad))
+
 
 class TestBuild(unittest.TestCase):
+    def test_line_breaks_cannot_add_calendar_lines(self):
+        entry = {**GOOD, "title": "One\r\nATTENDEE:x\rATTENDEE:y"}
+        ics = occal.to_ics([entry], "Test", dt.datetime(2026, 12, 10, tzinfo=dt.timezone.utc))
+        self.assertNotIn("\nATTENDEE", ics)
+        self.assertNotIn("\rATTENDEE", ics)
+
     def test_ics_and_json(self):
         stamp = dt.datetime(2026, 12, 10, tzinfo=dt.timezone.utc)
         recurring = {**GOOD, "id": "ca-annual", "jurisdiction": "CA", "recurring": "annual",
